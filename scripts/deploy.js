@@ -51,7 +51,7 @@
 //   const tx = await tokenSender.connect(owner).claimTokens(claimerAddress, amountToSend, signature); // Using the new variable here
 //   await tx.wait();
   
-//   console.log("✅ Tokens claimed successfully!");
+//   console.log(" Tokens claimed successfully!");
 
 //   // --- 6. VERIFY THE RESULT ---
 //   // We check the token balance of your specific address
@@ -117,7 +117,7 @@ async function main() {
   // const tx = await tokenSender.connect(owner).claimTokens(claimerAddress, amountToSend, signature); // Using the new variable here
   // await tx.wait();
   
-  // console.log("✅ Tokens claimed successfully!");
+  // console.log("Tokens claimed successfully!");
 
   // --- 6. VERIFY THE RESULT ---
   // We check the token balance of your specific address
